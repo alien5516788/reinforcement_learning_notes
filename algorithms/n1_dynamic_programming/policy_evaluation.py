@@ -1,7 +1,7 @@
 from . import GAMMA, Action, State, print_v_table, reward, world_model
 
 
-# Policy (π) - fixed
+# Policy (π) - defined
 #
 #   π(a | s)
 #

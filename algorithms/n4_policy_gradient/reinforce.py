@@ -7,7 +7,7 @@ ALPHA: float = 0.1
 GAMMA: float = 0.9
 
 
-# Policy (π_θ) - defined
+# Policy (π_θ) - derived
 #
 #   softmax
 #
